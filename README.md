@@ -9,8 +9,10 @@ Estudo de caso prático simulando o onboarding, auditoria de segurança (Discove
 
 ## Estrutura do Repositório
 - `terraform/02-remediado-well-architected/`: Infraestrutura corrigida com acesso privado via IAP, Menor Privilégio no bucket, Labels de custo e política de *Lifecycle* (30/90 dias).
-- `scripts/discovery-baseline.sh`: Script automatizado para coleta de ativos e permissões críticas.
+- `scripts/discovery-baseline.sh`: Script automatizado para coleta de ativos e permissões críticas (POP 01).
+- `scripts/hardening-pop02.sh`: Automação de *Organization Policies*, VPC customizada, firewall IAP e bucket de `tfstate` (POP 02).
 - `docs/pop-01-discovery-e-pam.md`: Procedimento operacional padrão de Discovery, adoção de PAM e offboarding.
+- `docs/pop-02-setup-guardrails-e-rede.md`: Procedimento operacional padrão de Landing Zone, Guardrails e Rede Segura.
 
 ## Resultado (Antes vs. Depois)
 | Domínio | Antes (Legado) | Depois (Remediado) |
